@@ -1,0 +1,8 @@
+[2023-10-01 10:00:00] [Login Attempt] [192.168.1.10] [192.168.1.1] User alice logged in successfully
+[2023-10-01 10:05:00] [Failed Login] [192.168.1.20] [192.168.1.1] Invalid password for user bob
+[2023-10-01 10:10:00] [Failed Login] [192.168.1.20] [192.168.1.1] Invalid password for user bob
+[2023-10-01 10:15:00] [Failed Login] [192.168.1.20] [192.168.1.1] Invalid password for user bob
+[2023-10-01 11:00:00] [Server Error] [192.168.1.1] [192.168.1.10] Database connection failed
+[2023-10-02 09:00:00] [Login Attempt] [192.168.1.30] [192.168.1.1] User charlie logged in successfully
+[2023-10-02 09:05:00] [File Access] [192.168.1.30] [192.168.1.1] Accessed sensitive file
+[2023-10-02 10:00:00] [Server Error] [192.168.1.1] [192.168.1.40] Network timeout
